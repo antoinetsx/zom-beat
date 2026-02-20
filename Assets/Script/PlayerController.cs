@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     public float[] zPositions;
-    public float attackRange = 2f;
+    public float attackRange = 5f;
     private int currentIndex = 1;
 
     public void OnMove(InputAction.CallbackContext context)
@@ -40,7 +40,6 @@ public class PlayerController : MonoBehaviour
                 if (zombie != null)
                 {
                     zombie.Die();
-                    Debug.Log("Zombie éliminé !");
                 }
             }
         }
