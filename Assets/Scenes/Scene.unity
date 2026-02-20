@@ -321,6 +321,7 @@ Transform:
   - {fileID: 763568615}
   - {fileID: 577421045}
   - {fileID: 816548357}
+  - {fileID: 399040683}
   m_Father: {fileID: 737513430}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &33197942
@@ -530,6 +531,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: d33bc934-2b2a-40aa-90a5-ab5c6f8326b1
     m_ActionName: 'gameplay/move[/Keyboard/leftArrow,/Keyboard/rightArrow]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 78324784}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+        m_MethodName: OnAttack
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: e91ddbe6-5aa2-4c54-9d0f-d6cc5f84ded7
+    m_ActionName: 'gameplay/attack[/Keyboard/space]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: gameplay
@@ -551,6 +568,7 @@ MonoBehaviour:
   - -6
   - 0
   - 6
+  attackRange: 4
 --- !u!136 &78324785
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -1218,7 +1236,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 301159183}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!20 &301159186
 Camera:
   m_ObjectHideFlags: 0
@@ -1422,7 +1440,7 @@ Transform:
   m_GameObject: {fileID: 377915710}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 0, z: -0}
+  m_LocalPosition: {x: 15.26, y: 0, z: -0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1456,11 +1474,42 @@ Transform:
   m_GameObject: {fileID: 394945105}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.89, y: 0.1, z: 6}
+  m_LocalPosition: {x: -4.89, y: 0.5, z: 6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 723885348}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &399040682
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 399040683}
+  m_Layer: 0
+  m_Name: spawnCombat3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &399040683
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399040682}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 9.58, y: 0.5, z: 6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 28480813}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &406897478
 GameObject:
@@ -1724,7 +1773,7 @@ Transform:
   m_GameObject: {fileID: 538341610}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.89, y: 0.1, z: -6}
+  m_LocalPosition: {x: -4.89, y: 0.5, z: -6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1932,6 +1981,37 @@ Transform:
   - {fileID: 1801170516}
   - {fileID: 301159187}
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &669085314
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 669085315}
+  m_Layer: 0
+  m_Name: spawnCombat2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &669085315
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669085314}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 9.58, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2057613465}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &720309198
 GameObject:
@@ -2599,18 +2679,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZombieSpawner
   zombiePrefab: {fileID: 2292302598194285460, guid: 14111dc0e8912fa43bf1cc2e3e4a2d4c, type: 3}
   spawnPoints:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 538341611}
+  - {fileID: 1736365332}
+  - {fileID: 394945106}
   combatPoints:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1578312995}
+  - {fileID: 669085315}
+  - {fileID: 399040683}
   initialSpawnRate: 3
   initialMoveSpeed: 2
   initialAttackDelay: 2
-  difficultyMultiplier: 0.05
-  maxDifficultyLimit: 5
+  difficultyMultiplier: 0.3
+  maxDifficultyLimit: 8
 --- !u!4 &1000310290
 Transform:
   m_ObjectHideFlags: 0
@@ -3195,7 +3275,7 @@ Transform:
   m_GameObject: {fileID: 1578312994}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 9.58, y: 0.1, z: -6}
+  m_LocalPosition: {x: 9.58, y: 0.5, z: -6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3337,7 +3417,7 @@ Transform:
   m_GameObject: {fileID: 1736365331}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.89, y: 0.1, z: 0}
+  m_LocalPosition: {x: -4.89, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4228,6 +4308,7 @@ Transform:
   - {fileID: 314798832}
   - {fileID: 18722172}
   - {fileID: 196224557}
+  - {fileID: 669085315}
   m_Father: {fileID: 737513430}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2132055945
