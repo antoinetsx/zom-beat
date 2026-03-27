@@ -9,15 +9,14 @@ public class ZombieSpawner : MonoBehaviour
 
     [Header("Settings")]
     public float initialSpawnRate = 3f;
-    public float minSpawnRate = 0.5f; // Cap pour ne pas être submergé instantanément
-    public float difficultyFactor = 0.01f; // Doit être identique au ZombieBehavior (0.01)
+    public float minSpawnRate = 0.5f;
+    public float difficultyFactor = 0.01f;
 
     public float zombieSpeed = 2f;
     private float nextSpawnTime;
 
     void Update()
     {
-        // Calcul du spawn rate dynamique basé sur le temps
         float currentSpawnRate = Mathf.Max(minSpawnRate, initialSpawnRate - (Time.timeSinceLevelLoad * difficultyFactor));
 
         if (Time.time >= nextSpawnTime)
@@ -44,7 +43,6 @@ public class ZombieSpawner : MonoBehaviour
 
         if (zb != null)
         {
-            // On passe la vitesse de base, le comportement gérera l'accélération
             zb.Setup(zombieSpeed, pathEndPoints[i].position.x, combatPos, platformCenters[i].position);
         }
     }
