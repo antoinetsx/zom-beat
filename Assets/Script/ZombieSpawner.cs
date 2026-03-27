@@ -34,7 +34,7 @@ public class ZombieSpawner : MonoBehaviour
 
         Vector3 combatPos = platformCenters[i].position + Vector3.up;
         int side = Random.Range(0, 4);
-        float dist = 3f;
+        float dist = 2f;
         if (side == 0) combatPos.x -= dist;
         else if (side == 1) combatPos.x += dist;
         else if (side == 2) combatPos.z -= dist;

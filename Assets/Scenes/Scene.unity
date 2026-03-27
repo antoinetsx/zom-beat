@@ -1177,66 +1177,6 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
---- !u!1 &286285440
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 286285442}
-  - component: {fileID: 286285443}
-  m_Layer: 0
-  m_Name: oscQueryManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &286285442
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 286285440}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 25.82791, y: 0, z: -0.30556}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &286285443
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 286285440}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9b410c968d301349a7ff6a8fac6be04, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: OSCQuery::OSCQuery.OSCQuery
-  localPort: 9010
-  serverName: Unity-OSCQuery
-  rootObject: {fileID: 0}
-  objectFilterMode: 1
-  filteredObjects:
-  - {fileID: 78324782}
-  componentFilterMode: 2
-  filteredComponentNames:
-  - MeshRenderer
-  - MeshFilter
-  - BoxCollider
-  - MeshCollider
-  excludeInternalUnityParams: 0
-  excludeGlobalTransformParams: 0
-  excludeLocalTransformParams: 0
-  excludeThisObject: 1
 --- !u!1 &298280335
 GameObject:
   m_ObjectHideFlags: 0
@@ -2931,6 +2871,87 @@ MonoBehaviour:
       BarrelClipping: 0.25
       Anamorphism: 0
   BlendHint: 0
+--- !u!1001 &822906457
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.00273
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.66388
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Size.x
+      value: 0.24763803
+      objectReference: {fileID: 0}
+    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Size.y
+      value: 2.3634086
+      objectReference: {fileID: 0}
+    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Size.z
+      value: 3.0236235
+      objectReference: {fileID: 0}
+    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Center.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Center.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Center.z
+      value: -0.23701763
+      objectReference: {fileID: 0}
+    - target: {fileID: 4525121466042221383, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+      propertyPath: m_Name
+      value: zombiePrefab
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -3402,7 +3423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f5614bf89356b946a315416e0f69507, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieSpawner
-  zombiePrefab: {fileID: 2292302598194285460, guid: 14111dc0e8912fa43bf1cc2e3e4a2d4c, type: 3}
+  zombiePrefab: {fileID: 4525121466042221383, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
   pathStartPoints:
   - {fileID: 538341611}
   - {fileID: 1736365332}
@@ -3446,7 +3467,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d12b9c29fb2787946904adddb3701f87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  playerHP: 1000000
+  playerHP: 100000
   killedZombies: 0
   gameOver: {fileID: 347227315}
   scoreText: {fileID: 1606243582}
@@ -3860,6 +3881,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1282718130}
   - component: {fileID: 1282718129}
+  - component: {fileID: 1282718131}
   m_Layer: 0
   m_Name: oscJackManager
   m_TagString: Untagged
@@ -3931,6 +3953,140 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1282718131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1282718128}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f8f979447c54247bcba0d5441e6081, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: OscJack.Runtime::OscJack.OscEventReceiver
+  _connection: {fileID: 11400000, guid: 556ba612e069e49439cf2c14b53925c0, type: 2}
+  _oscAddress: /attack
+  _dataType: 5
+  _event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 78324782}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _intEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  _floatEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 78324782}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _vector2Event:
+    m_PersistentCalls:
+      m_Calls: []
+  _vector3Event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 78324784}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+        m_MethodName: ExecuteAttack
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _vector4Event:
+    m_PersistentCalls:
+      m_Calls: []
+  _vector2IntEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  _vector3IntEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  _stringEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 78324784}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+        m_MethodName: ExecuteAttack
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!1 &1348760295
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1348760297}
+  - component: {fileID: 1348760296}
+  m_Layer: 0
+  m_Name: ZombieBehavior
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1348760296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1348760295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e519a8fdfd768f54b8fe9d7890877d4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieBehavior
+--- !u!4 &1348760297
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1348760295}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.13847, y: 0, z: 6.85883}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6160,7 +6316,8 @@ SceneRoots:
   - {fileID: 582360173}
   - {fileID: 33197949}
   - {fileID: 1000310290}
-  - {fileID: 286285442}
   - {fileID: 1535093353}
   - {fileID: 78324788}
   - {fileID: 1282718130}
+  - {fileID: 1348760297}
+  - {fileID: 822906457}
