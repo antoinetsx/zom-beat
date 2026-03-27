@@ -28,6 +28,8 @@ public class ZombieSpawner : MonoBehaviour
 
     void Spawn()
     {
+        if (pathStartPoints.Length == 0) return;
+
         int i = Random.Range(0, pathStartPoints.Length);
 
         Vector3 combatPos = platformCenters[i].position + Vector3.up;

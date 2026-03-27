@@ -11,12 +11,17 @@ public class ZombieBehavior : MonoBehaviour
     private float lastAttackTime;
     private float baseAttackCooldown = 2.0f;
     private float minAttackCooldown = 0.5f;
+    private float maxSpeedMultiplier = 3.0f;
 
-    private float maxSpeedMultiplier = 3.0f; 
+    private Vector3 moveTarget;
 
     public void Setup(float s, float limit, Vector3 cPos, Vector3 center)
     {
-        baseSpeed = s; xLimit = limit; combatPos = cPos; target = center;
+        baseSpeed = s;
+        xLimit = limit;
+        combatPos = cPos;
+        target = center;
+        moveTarget = new Vector3(xLimit, transform.position.y, transform.position.z);
     }
 
     void Update()
@@ -27,9 +32,9 @@ public class ZombieBehavior : MonoBehaviour
         {
             float currentSpeed = baseSpeed * Mathf.Min(maxSpeedMultiplier, 1.0f + timeFactor);
 
-            transform.Translate(Vector3.right * currentSpeed * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, moveTarget, currentSpeed * Time.deltaTime);
 
-            if (transform.position.x >= xLimit)
+            if (Vector3.Distance(transform.position, moveTarget) < 0.1f)
             {
                 transform.position = combatPos;
                 transform.LookAt(new Vector3(target.x, transform.position.y, target.z));
