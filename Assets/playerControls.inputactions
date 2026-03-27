@@ -7,18 +7,63 @@
             "id": "171c4f73-9042-4a5d-ac9a-41732d676604",
             "actions": [
                 {
-                    "name": "move",
-                    "type": "Value",
-                    "id": "d33bc934-2b2a-40aa-90a5-ab5c6f8326b1",
-                    "expectedControlType": "Vector2",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": true
-                },
-                {
-                    "name": "attack",
+                    "name": "attackFront",
                     "type": "Button",
                     "id": "e91ddbe6-5aa2-4c54-9d0f-d6cc5f84ded7",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "attackBack",
+                    "type": "Button",
+                    "id": "18d31958-314f-44ae-9de2-3e6f691e374a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "attackLeft",
+                    "type": "Button",
+                    "id": "c6e25766-5974-4a46-bc94-b3a3ce4782f6",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "attackRight",
+                    "type": "Button",
+                    "id": "26372563-978e-46cf-b357-c9e73f8addc4",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "platform1",
+                    "type": "Button",
+                    "id": "bfc95e72-b627-4760-8e76-d1188de1a3ae",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "platform2",
+                    "type": "Button",
+                    "id": "3efc0688-190c-4e4e-b6cf-5cf9c9359d64",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "platform3",
+                    "type": "Button",
+                    "id": "bc3cf364-89fe-4155-b2b4-440bf99b4bd3",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -27,46 +72,79 @@
             ],
             "bindings": [
                 {
-                    "name": "2D Vector",
-                    "id": "8f33efef-4a8b-4009-bc33-eeb0848f127c",
-                    "path": "2DVector",
+                    "name": "",
+                    "id": "19d8c580-8847-4027-8035-dd3b012598c1",
+                    "path": "<Keyboard>/i",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "move",
-                    "isComposite": true,
+                    "action": "attackFront",
+                    "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "left",
-                    "id": "50031e2c-a1fb-438c-9839-bf8c167b1e81",
-                    "path": "<Keyboard>/leftArrow",
+                    "name": "",
+                    "id": "fc6b4232-f59f-4adc-8754-8544deadd8f2",
+                    "path": "<Keyboard>/k",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "move",
+                    "action": "attackBack",
                     "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "right",
-                    "id": "dbdf3411-40a6-4805-881b-b7e6bd772019",
-                    "path": "<Keyboard>/rightArrow",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "move",
-                    "isComposite": false,
-                    "isPartOfComposite": true
+                    "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "19d8c580-8847-4027-8035-dd3b012598c1",
-                    "path": "<Keyboard>/space",
+                    "id": "60a46bd1-b7d3-4228-afa1-eb19a700798e",
+                    "path": "<Keyboard>/j",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "attack",
+                    "action": "attackLeft",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "acb408c2-c6dd-4247-ac38-1abc4f15d3e1",
+                    "path": "<Keyboard>/l",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "attackRight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "918e88a5-9e47-449f-8793-4c8c43911dbf",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "platform1",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f1f4b33f-2822-4944-a664-2b1db7331c70",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "platform2",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dbab57d3-7f81-40e8-a913-8ba4d8ce7394",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "platform3",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

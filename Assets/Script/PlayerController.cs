@@ -1,47 +1,65 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
+using UnityEngine.InputSystem; // Indispensable
 
 public class PlayerController : MonoBehaviour
 {
-    public float[] zPositions;
+    [Header("Configuration")]
+    public Transform[] platforms;
     public float attackRange = 5f;
-    private int currentIndex = 1;
+    public LayerMask zombieLayer;
 
-    public void OnMove(InputAction.CallbackContext context)
+    // --- MÉTHODES POUR LES EVENTS (Apparaissent dans l'inspecteur) ---
+    // Note : elles doivent être 'public' et avoir le paramètre 'CallbackContext'
+
+    public void On1(InputAction.CallbackContext context)
     {
-        if (context.started)
+        if (context.performed) TeleportTo(0);
+    }
+    public void On2(InputAction.CallbackContext context)
+    {
+        if (context.performed) TeleportTo(1);
+    }
+    public void On3(InputAction.CallbackContext context)
+    {
+        if (context.performed) TeleportTo(2);
+    }
+
+    public void OnFront(InputAction.CallbackContext context)
+    {
+        if (context.performed) ExecuteAttack(Vector3.left);
+    }
+    public void OnBack(InputAction.CallbackContext context)
+    {
+        if (context.performed) ExecuteAttack(Vector3.right);
+    }
+    public void OnLeft(InputAction.CallbackContext context)
+    {
+        if (context.performed) ExecuteAttack(Vector3.back);
+    }
+    public void OnRight(InputAction.CallbackContext context)
+    {
+        if (context.performed) ExecuteAttack(Vector3.forward);
+    }
+
+    // --- LOGIQUE INTERNE ---
+
+    private void TeleportTo(int index)
+    {
+        if (platforms != null && index >= 0 && index < platforms.Length)
         {
-            Vector2 input = context.ReadValue<Vector2>();
-
-            if (input.x > 0)
-            {
-                currentIndex++;
-                if (currentIndex >= zPositions.Length) currentIndex = 0;
-            }
-            else if (input.x < 0)
-            {
-                currentIndex--;
-                if (currentIndex < 0) currentIndex = zPositions.Length - 1;
-            }
-
-            transform.position = new Vector3(transform.position.x, transform.position.y, zPositions[currentIndex]);
+            transform.position = platforms[index].position + Vector3.up * 1f;
+            Debug.Log("TP plateforme " + (index + 1));
         }
     }
 
-    public void OnAttack(InputAction.CallbackContext context)
+    private void ExecuteAttack(Vector3 direction)
     {
-        if (context.started)
+        RaycastHit hit;
+        if (Physics.Raycast(transform.position, direction, out hit, attackRange, zombieLayer))
         {
-            Collider[] hitColliders = Physics.OverlapSphere(transform.position, attackRange);
-
-            foreach (var hitCollider in hitColliders)
-            {
-                ZombieBehavior zombie = hitCollider.GetComponent<ZombieBehavior>();
-                if (zombie != null)
-                {
-                    zombie.Die();
-                }
-            }
+            ZombieBehavior zombie = hit.transform.GetComponent<ZombieBehavior>();
+            if (zombie != null) zombie.Die();
         }
+        Debug.DrawRay(transform.position, direction * attackRange, Color.red, 0.5f);
     }
 }
