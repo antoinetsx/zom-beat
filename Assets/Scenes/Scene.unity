@@ -2871,87 +2871,6 @@ MonoBehaviour:
       BarrelClipping: 0.25
       Anamorphism: 0
   BlendHint: 0
---- !u!1001 &822906457
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 3.00273
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 3.66388
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 975179682656836445, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Size.x
-      value: 0.24763803
-      objectReference: {fileID: 0}
-    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Size.y
-      value: 2.3634086
-      objectReference: {fileID: 0}
-    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Size.z
-      value: 3.0236235
-      objectReference: {fileID: 0}
-    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Center.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Center.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3124263858335424479, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Center.z
-      value: -0.23701763
-      objectReference: {fileID: 0}
-    - target: {fileID: 4525121466042221383, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
-      propertyPath: m_Name
-      value: zombiePrefab
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -3423,7 +3342,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f5614bf89356b946a315416e0f69507, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieSpawner
-  zombiePrefab: {fileID: 4525121466042221383, guid: f9498d132a1b1a248be81d2875e9374d, type: 3}
+  zombiePrefab: {fileID: 7779825932259606278, guid: 9a1c0f521398bb44c948ce953f033be6, type: 3}
   pathStartPoints:
   - {fileID: 538341611}
   - {fileID: 1736365332}
@@ -6320,4 +6239,3 @@ SceneRoots:
   - {fileID: 78324788}
   - {fileID: 1282718130}
   - {fileID: 1348760297}
-  - {fileID: 822906457}

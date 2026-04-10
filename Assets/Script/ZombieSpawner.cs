@@ -40,12 +40,16 @@ public class ZombieSpawner : MonoBehaviour
         else if (side == 2) combatPos.z -= dist;
         else combatPos.z += dist;
 
-        GameObject go = Instantiate(zombiePrefab, pathStartPoints[i].position, pathStartPoints[i].rotation);
-        ZombieBehavior zb = go.GetComponent<ZombieBehavior>();
+        GameObject go = Instantiate(zombiePrefab, pathStartPoints[i].position, Quaternion.identity);
 
+        Vector3 lookTarget = platformCenters[i].position;
+        lookTarget.y = go.transform.position.y;
+        go.transform.LookAt(lookTarget);
+
+        ZombieBehavior zb = go.GetComponent<ZombieBehavior>();
         if (zb != null)
         {
-            zb.Setup(zombieSpeed, pathEndPoints[i].position.x, combatPos, platformCenters[i].position);
+            zb.Setup(zombieSpeed, pathEndPoints[i].position.x, combatPos, platformCenters[i].position, go.transform.rotation);
         }
     }
 }
