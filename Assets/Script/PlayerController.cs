@@ -8,6 +8,10 @@ public class PlayerController : MonoBehaviour
     public float attackRange = 5f;
     public LayerMask zombieLayer;
 
+    [Header("Audio")]
+    public AudioSource playerAudioSource;
+    public AudioClip[] attackSFX;
+
     public void On1(InputAction.CallbackContext context)
     {
         if (context.performed) TeleportTo(0);
@@ -43,18 +47,22 @@ public class PlayerController : MonoBehaviour
         if (platforms != null && index >= 0 && index < platforms.Length)
         {
             transform.position = platforms[index].position + Vector3.up * 1f;
-            Debug.Log("TP plateforme " + (index + 1));
         }
     }
 
     public void ExecuteAttack(Vector3 direction)
     {
+        if (playerAudioSource && attackSFX.Length > 0)
+        {
+            int randomIndex = Random.Range(0, attackSFX.Length);
+            playerAudioSource.PlayOneShot(attackSFX[randomIndex]);
+        }
+
         RaycastHit hit;
         if (Physics.Raycast(transform.position, direction, out hit, attackRange, zombieLayer))
         {
             ZombieBehavior zombie = hit.transform.GetComponent<ZombieBehavior>();
             if (zombie != null) zombie.Die();
         }
-        Debug.DrawRay(transform.position, direction * attackRange, Color.blue, 1f);
     }
 }

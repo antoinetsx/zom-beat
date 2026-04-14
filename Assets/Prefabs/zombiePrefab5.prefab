@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7453910510930914359}
   - component: {fileID: 1959226549057737283}
   - component: {fileID: 1216878212053211574}
+  - component: {fileID: 1157498262259158857}
   m_Layer: 0
   m_Name: zombiePrefab5
   m_TagString: Untagged
@@ -47,6 +48,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e519a8fdfd768f54b8fe9d7890877d4e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieBehavior
+  deathEffectPrefab: {fileID: 0}
+  zombieAudioSource: {fileID: 1157498262259158857}
+  ambientSounds:
+  - {fileID: 8300000, guid: 84fdb4f1b3225384699512abb5f39333, type: 3}
+  - {fileID: 8300000, guid: 17f82c672dfbd2d4697652adde74e84a, type: 3}
+  - {fileID: 8300000, guid: 8525632afb20dc7448cc4c9423a6590d, type: 3}
+  - {fileID: 8300000, guid: f1b1f370989d334468af17249ecf2928, type: 3}
+  - {fileID: 8300000, guid: 781a24e3c47c64e46a3aff22eec67958, type: 3}
+  attackSounds:
+  - {fileID: 8300000, guid: 278e18c96e150aa41b81193eaba86690, type: 3}
+  - {fileID: 8300000, guid: 13c6f9fa147f80945b1526a62867d41b, type: 3}
+  - {fileID: 8300000, guid: 738d968a523e3314b90f3df0c5b23fd0, type: 3}
+  - {fileID: 8300000, guid: 8c0bf98869796604a98b077f2e35b79e, type: 3}
+  - {fileID: 8300000, guid: 0fcfe2e07f6dfb14a9ac80f0a232aac6, type: 3}
+  - {fileID: 8300000, guid: 4404f9eb664254c4191196a172e77e03, type: 3}
+  - {fileID: 8300000, guid: 96c3b94660e6a3d45998fbbdecde8db2, type: 3}
+  - {fileID: 8300000, guid: 5056027900f7e334ebb2a1631c5da9af, type: 3}
+  - {fileID: 8300000, guid: 5797ee73b1aa56e4e9d0e18201c3c303, type: 3}
+  deathSounds:
+  - {fileID: 8300000, guid: 88247865d656ce044887d8cb59d6640b, type: 3}
+  - {fileID: 8300000, guid: ce752552d8fb0ab42af76f08131d24e9, type: 3}
+  - {fileID: 8300000, guid: 7091799b1e96e85499fafecd9d1e53bb, type: 3}
+  - {fileID: 8300000, guid: aa8b56ffacbc80a4bac9a61ff3e03786, type: 3}
 --- !u!54 &1959226549057737283
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -95,6 +119,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.24763803, y: 2.3634086, z: 3.0236235}
   m_Center: {x: 0, y: 0, z: -0.23701763}
+--- !u!82 &1157498262259158857
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1021223986469645271}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &7843388393046737763
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -17,6 +17,17 @@ public class ZombieBehavior : MonoBehaviour
     private Vector3 moveTarget;
     private Animator anim;
 
+    [Header("Visual Effects")]
+    public GameObject deathEffectPrefab;
+
+    [Header("Audio")]
+    public AudioSource zombieAudioSource;
+    public AudioClip[] ambientSounds;
+    public AudioClip[] attackSounds;
+    public AudioClip[] deathSounds;
+
+    private float nextAmbientTime;
+
     public void Setup(float s, float limit, Vector3 cPos, Vector3 center, Quaternion spawnRotation)
     {
         baseSpeed = s;
@@ -27,10 +38,23 @@ public class ZombieBehavior : MonoBehaviour
         moveTarget = new Vector3(xLimit, transform.position.y, transform.position.z);
 
         anim = GetComponentInChildren<Animator>();
+        nextAmbientTime = Time.time + Random.Range(2f, 10f);
     }
 
     void Update()
     {
+        if (Time.timeScale == 0) return;
+
+        if (Time.time > nextAmbientTime)
+        {
+            if (zombieAudioSource && ambientSounds.Length > 0)
+            {
+                int randomIndex = Random.Range(0, ambientSounds.Length);
+                zombieAudioSource.PlayOneShot(ambientSounds[randomIndex]);
+            }
+            nextAmbientTime = Time.time + Random.Range(1f, 5f);
+        }
+
         float timeFactor = Time.timeSinceLevelLoad * 0.01f;
 
         if (!isTeleported)
@@ -45,7 +69,6 @@ public class ZombieBehavior : MonoBehaviour
                 Vector3 lookAtPoint = target;
                 lookAtPoint.y = transform.position.y;
                 transform.LookAt(lookAtPoint);
-
                 transform.Rotate(0, 180f, 0);
 
                 isTeleported = true;
@@ -76,12 +99,30 @@ public class ZombieBehavior : MonoBehaviour
         if (GameManager.instance != null)
         {
             GameManager.instance.TakeDamage();
+
+            if (zombieAudioSource && attackSounds.Length > 0)
+            {
+                int randomIndex = Random.Range(0, attackSounds.Length);
+                zombieAudioSource.PlayOneShot(attackSounds[randomIndex]);
+            }
         }
     }
 
     public void Die()
     {
         if (GameManager.instance != null) GameManager.instance.AddKill();
+
+        if (deathSounds != null && deathSounds.Length > 0)
+        {
+            int randomIndex = Random.Range(0, deathSounds.Length);
+            AudioSource.PlayClipAtPoint(deathSounds[randomIndex], transform.position);
+        }
+
+        if (deathEffectPrefab != null)
+        {
+            Instantiate(deathEffectPrefab, transform.position, Quaternion.identity);
+        }
+
         Destroy(gameObject);
     }
 }
