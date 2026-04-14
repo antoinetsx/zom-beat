@@ -12,6 +12,9 @@ public class ZombieSpawner : MonoBehaviour
     public float minSpawnRate = 0.5f;
     public float difficultyFactor = 0.01f;
 
+    [Tooltip("Distance entre le zombie et le centre de la plateforme après TP")]
+    public float combatDistance = 4f;
+
     public float zombieSpeed = 2f;
     private float nextSpawnTime;
 
@@ -34,11 +37,11 @@ public class ZombieSpawner : MonoBehaviour
 
         Vector3 combatPos = platformCenters[i].position + Vector3.up;
         int side = Random.Range(0, 4);
-        float dist = 2f;
-        if (side == 0) combatPos.x -= dist;
-        else if (side == 1) combatPos.x += dist;
-        else if (side == 2) combatPos.z -= dist;
-        else combatPos.z += dist;
+
+        if (side == 0) combatPos.x -= combatDistance;
+        else if (side == 1) combatPos.x += combatDistance;
+        else if (side == 2) combatPos.z -= combatDistance;
+        else combatPos.z += combatDistance;
 
         GameObject go = Instantiate(zombiePrefab, pathStartPoints[i].position, Quaternion.identity);
 
