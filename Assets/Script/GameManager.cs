@@ -8,10 +8,33 @@ public class GameManager : MonoBehaviour
     public int playerHP = 10;
     public int killedZombies = 0;
 
+    [Header("UI Panels")]
+    public GameObject startMenu;
     public GameObject gameOver;
     public TextMeshProUGUI scoreText;
 
-    void Awake() { instance = this; }
+    void Awake()
+    {
+        instance = this; //
+    }
+
+    void Start()
+    {
+        Time.timeScale = 0f;
+        if (startMenu != null) startMenu.SetActive(true);
+        if (gameOver != null) gameOver.SetActive(false);
+    }
+
+    public void StartGame()
+    {
+        Time.timeScale = 1f;
+        if (startMenu != null) startMenu.SetActive(false);
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit();
+    }
 
     public void TakeDamage()
     {
