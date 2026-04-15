@@ -46,6 +46,7 @@ public class PlayerController : MonoBehaviour
     {
         if (platforms != null && index >= 0 && index < platforms.Length)
         {
+            // move player slightly above platform surface
             transform.position = platforms[index].position + Vector3.up * 1f;
         }
     }

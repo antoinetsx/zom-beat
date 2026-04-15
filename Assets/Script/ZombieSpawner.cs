@@ -12,7 +12,7 @@ public class ZombieSpawner : MonoBehaviour
     public float minSpawnRate = 0.5f;
     public float difficultyFactor = 0.01f;
 
-    [Tooltip("Distance entre le zombie et le centre de la plateforme après TP")]
+    [Tooltip("distance between zombie and platform center after teleporting")]
     public float combatDistance = 4f;
 
     public float zombieSpeed = 2f;
@@ -20,6 +20,7 @@ public class ZombieSpawner : MonoBehaviour
 
     void Update()
     {
+        // reduce spawn delay over time
         float currentSpawnRate = Mathf.Max(minSpawnRate, initialSpawnRate - (Time.timeSinceLevelLoad * difficultyFactor));
 
         if (Time.time >= nextSpawnTime)
@@ -35,6 +36,7 @@ public class ZombieSpawner : MonoBehaviour
 
         int i = Random.Range(0, pathStartPoints.Length);
 
+        // calculate random combat position around the center
         Vector3 combatPos = platformCenters[i].position + Vector3.up;
         int side = Random.Range(0, 4);
 

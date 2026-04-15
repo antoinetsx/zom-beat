@@ -4,7 +4,13 @@ using TMPro;
 public class SyncHealthText : MonoBehaviour
 {
     private TextMeshProUGUI textMesh;
-    void Start() { textMesh = GetComponent<TextMeshProUGUI>(); }
+
+    void Start()
+    {
+        //prevents crash on macOS (black magic ?)
+        textMesh = GetComponent<TextMeshProUGUI>();
+    }
+
     void Update()
     {
         if (GameManager.instance != null && textMesh != null)

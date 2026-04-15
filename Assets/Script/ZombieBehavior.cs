@@ -38,6 +38,7 @@ public class ZombieBehavior : MonoBehaviour
         moveTarget = new Vector3(xLimit, transform.position.y, transform.position.z);
 
         anim = GetComponentInChildren<Animator>();
+        // schedule first random groan
         nextAmbientTime = Time.time + Random.Range(2f, 10f);
     }
 
@@ -55,6 +56,7 @@ public class ZombieBehavior : MonoBehaviour
             nextAmbientTime = Time.time + Random.Range(1f, 5f);
         }
 
+        // scale speed based on time passed
         float timeFactor = Time.timeSinceLevelLoad * 0.01f;
 
         if (!isTeleported)
@@ -69,6 +71,7 @@ public class ZombieBehavior : MonoBehaviour
                 Vector3 lookAtPoint = target;
                 lookAtPoint.y = transform.position.y;
                 transform.LookAt(lookAtPoint);
+                // flip to face the center correctly
                 transform.Rotate(0, 180f, 0);
 
                 isTeleported = true;
@@ -115,6 +118,7 @@ public class ZombieBehavior : MonoBehaviour
         if (deathSounds != null && deathSounds.Length > 0)
         {
             int randomIndex = Random.Range(0, deathSounds.Length);
+            // play sound at location before destroying object
             AudioSource.PlayClipAtPoint(deathSounds[randomIndex], transform.position);
         }
 

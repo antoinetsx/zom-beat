@@ -27,6 +27,7 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
+        // freeze the game at launch
         Time.timeScale = 0f;
         if (startMenu != null) startMenu.SetActive(true);
         if (gameOver != null) gameOver.SetActive(false);
