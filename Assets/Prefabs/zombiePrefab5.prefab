@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e519a8fdfd768f54b8fe9d7890877d4e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieBehavior
-  deathEffectPrefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 3744627829199594890, guid: b728e69d650440a4e8375d643b183858, type: 3}
   zombieAudioSource: {fileID: 1157498262259158857}
   ambientSounds:
   - {fileID: 8300000, guid: 84fdb4f1b3225384699512abb5f39333, type: 3}
